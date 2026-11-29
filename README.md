@@ -2,7 +2,7 @@
 
 A small kit for testing an enterprise question-answering (RAG) pipeline: retrieval from a document set, guardrails, and a test suite that scores them. The sample documents belong to a made-up company, Contoso.
 
-Live demo: https://groundcheck.vercel.app
+Live demo: https://rag-groundcheck.vercel.app
 
 ## What it checks
 - **Retrieval.** BM25 over passages. The suite reports how often the right passage is in the top 3 and the mean reciprocal rank.
